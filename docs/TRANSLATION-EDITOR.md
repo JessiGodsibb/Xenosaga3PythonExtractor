@@ -178,7 +178,7 @@ Saving, backups (`<project> backups/`, automatic copies, checkpoints,
 restore), the spreadsheet (TSV) export and import, *Copy group for
 translation* / *Paste translations*, translation memory, search and filters
 work as in the Episode I editor; its
-[reference](https://github.com/LinuxJessi/Xenosaga1PythonExtractor/blob/main/docs/TRANSLATION-EDITOR.md)
+[reference](https://github.com/JessiGodsibb/Xenosaga1PythonExtractor/blob/main/docs/TRANSLATION-EDITOR.md)
 describes them. What changed here (2026-11-26):
 
 * **Saving** belongs to the project it started for: a reply that comes back

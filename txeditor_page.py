@@ -700,7 +700,7 @@ body.adv .simponly { display: none !important; }
   <div class="hrow">
     <h1><span>Xenosaga</span><span class="i"> III</span><span class="sep">·</span><span class="sub">TRANSLATION EDITOR</span></h1>
     <a class="back" href="/">&larr; Extractor cards</a>
-    <a class="back" href="https://github.com/LinuxJessi/Xenosaga3PythonExtractor/blob/main/docs/TRANSLATING-GUIDE.md" target="_blank" rel="noopener" title="The beginner's guide: every step, with pictures (opens in a new tab)">Guide</a>
+    <a class="back" href="https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/blob/main/docs/TRANSLATING-GUIDE.md" target="_blank" rel="noopener" title="The beginner's guide: every step, with pictures (opens in a new tab)">Guide</a>
     <span class="spacer"></span>
     <label class="advsw" title="Simple shows only what you need to translate. Advanced adds ids, fonts, byte limits, spreadsheets (TSV) and the hidden debug lines."><input type="checkbox" id="advanced"><span class="trk"><i></i></span><span>Advanced</span></label>
     <span class="from" id="fromlbl" title="What you translate from: the text of the discs you opened, or (USA discs) the Japanese of the Japan discs (step 2, Language setup)">Translating from <b>English</b> (this disc set)</span>

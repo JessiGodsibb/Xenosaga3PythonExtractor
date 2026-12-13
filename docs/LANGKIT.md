@@ -156,7 +156,7 @@ text. The
 
 * **On its own:** the editor has its own download,
   `Xenosaga3-Translation-Editor-<version>-win64.zip`, on the
-  [releases page](https://github.com/LinuxJessi/Xenosaga3PythonExtractor/releases)
+  [releases page](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/releases)
   from v0.3.0 on.
   On macOS, `python build.py --editor` builds
   `Xenosaga-III-Translation-Editor.app`. Double-click it and the editor opens
@@ -191,7 +191,7 @@ Cherokee and Arabic dialogue. All of these were on USA
 Disc 1 (the captures above). Next on the list are battles, Disc 2 and the
 disc swap, and the Japanese discs. Boot your build in an emulator before you
 share it, and please tell us what you find:
-<https://github.com/LinuxJessi/Xenosaga3PythonExtractor/issues>.
+<https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/issues>.
 
 The editor began as the Episode I kit's translation editor. It has the same
 page, project file, backups and language list, with Episode III's own readers

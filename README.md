@@ -43,11 +43,11 @@ retouched.
 > people who love the game.
 
 This kit has two siblings, built the same way:
-[Episode I](https://github.com/LinuxJessi/Xenosaga1PythonExtractor) and
-[Episode II](https://github.com/LinuxJessi/Xenosaga2PythonExtractor).
+[Episode I](https://github.com/JessiGodsibb/Xenosaga1PythonExtractor) and
+[Episode II](https://github.com/JessiGodsibb/Xenosaga2PythonExtractor).
 
 > **Beta: feedback wanted.** Please tell us what breaks, on the
-> [issues page](https://github.com/LinuxJessi/Xenosaga3PythonExtractor/issues).
+> [issues page](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/issues).
 > Reading is tested on all five disc images. Discs written by the kit have
 > been played in the emulator in English, Arabic, Hindi, Amharic, Georgian,
 > Japanese, French, Spanish, Chinese, Cherokee, Korean, Russian and N'Ko, plus
@@ -68,7 +68,7 @@ This kit has two siblings, built the same way:
 ## Getting started
 
 **The easy way on Windows: download the app.** From the
-[latest release](https://github.com/LinuxJessi/Xenosaga3PythonExtractor/releases/latest),
+[latest release](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/releases/latest),
 download `Xenosaga3-Extractor-X.Y.Z-win64.zip`. Everything it needs is
 inside. Right-click it, choose *Extract All*, open the folder and
 double-click `gui.exe`. The first time, Windows may say "Windows protected
@@ -514,5 +514,5 @@ the corrected disc model.
 Xenosaga Episode III was made by Monolith Soft and published by Namco. This
 project is not affiliated with either and contains no game data.
 
-**Sibling kits:** [Episode I](https://github.com/LinuxJessi/Xenosaga1PythonExtractor) ·
-[Episode II](https://github.com/LinuxJessi/Xenosaga2PythonExtractor)
+**Sibling kits:** [Episode I](https://github.com/JessiGodsibb/Xenosaga1PythonExtractor) ·
+[Episode II](https://github.com/JessiGodsibb/Xenosaga2PythonExtractor)

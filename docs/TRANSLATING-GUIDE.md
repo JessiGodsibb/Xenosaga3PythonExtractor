@@ -71,7 +71,7 @@ above).
 
 **The app (Windows).** The editor also comes as a download of its own,
 `Xenosaga3-Translation-Editor-<version>-win64.zip`, on the kit's
-[releases page](https://github.com/LinuxJessi/Xenosaga3PythonExtractor/releases):
+[releases page](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/releases):
 unzip it and double-click **Xenosaga-III-Translation-Editor**, with
 nothing else to install. The editor comes with v0.3.0 and later.
 
@@ -516,7 +516,7 @@ the two sets takes a moment. It is then saved, so the next start is quick.
 | The text looks wrong in the game | Text runs out of its box: shorten it. A letter is missing or odd: tell us which line, in a GitHub issue. |
 
 If you are stuck, open an issue on the kit's
-[GitHub page](https://github.com/LinuxJessi/Xenosaga3PythonExtractor/issues).
+[GitHub page](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/issues).
 Say what you clicked, and copy the exact message.
 
 ## 16. Words used in this guide

@@ -127,7 +127,7 @@ if sys.platform == "darwin":
         coll,
         name="Xenosaga-III-Translation-Editor.app",
         icon=str(ICNS) if ICNS.exists() else None,
-        bundle_identifier="io.github.linuxjessi.xenosaga3translationeditor",
+        bundle_identifier="io.github.jessigodsibb.xenosaga3translationeditor",
         info_plist={
             "CFBundleName": "Xenosaga III Translation Editor",
             "CFBundleDisplayName": "Xenosaga III Translation Editor",

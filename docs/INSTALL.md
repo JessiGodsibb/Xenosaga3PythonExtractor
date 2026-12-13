@@ -16,7 +16,7 @@ The Windows release zip holds everything: Python, the packages, ffmpeg and
 7-Zip. Nothing else to install. (Available since v0.2.3.)
 
 1. Download
-   **[the latest Windows release zip](https://github.com/LinuxJessi/Xenosaga3PythonExtractor/releases/latest)**:
+   **[the latest Windows release zip](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/releases/latest)**:
    look for `Xenosaga3-Extractor-X.Y.Z-win64.zip` under *Assets* (about 95 MB).
 2. Right-click it and choose **Extract All…**, anywhere you have space.
    Extracting matters: double-clicking `gui.exe` from inside the zip preview
@@ -36,7 +36,7 @@ The download is not signed with a paid Microsoft code-signing certificate,
 so SmartScreen calls it "unrecognized". That is a reputation check, not a
 malware verdict. The file is exactly the one GitHub Actions built from the
 source in this repository (build log:
-`https://github.com/LinuxJessi/Xenosaga3PythonExtractor/actions`).
+`https://github.com/JessiGodsibb/Xenosaga3PythonExtractor/actions`).
 
 What the build does to keep the warning small:
 
